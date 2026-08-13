@@ -1,0 +1,47 @@
+package mydefined:package3hl16smu1p;
+
+interface itf-arpoig8f1c {
+    enum enmijnvgf {
+        e0,
+        e1,
+        e2,
+        e3,
+        e4,
+    }
+
+    resource res0 {
+        constructor(name: string);
+        get-name: func() -> string;
+        m-lqc38hy: func(a0: result<list<own<res0>>, string>) -> own<res0>;
+        m-mr3xkxw: func(a0: list<option<own<res2>>>) -> own<res2>;
+        s-ydocuzr: static func(a0: result<borrow<res1>, string>) -> string;
+        s-u3jqip9: static func(a0: tuple<own<res1>, string>, a1: string) -> own<res0>;
+    }
+
+    resource res1 {
+        constructor(name: string);
+        get-name: func() -> string;
+        m-f1eyy37: func(a0: string, a1: string) -> own<res2>;
+        m-yvhs1k3: func(a0: string) -> string;
+        m-i6l6gt6: func(a0: own<res2>) -> own<res1>;
+        s-bpff5e8: static func(a0: option<borrow<res1>>) -> string;
+    }
+
+    resource res2 {
+        constructor(name: string);
+        get-name: func() -> string;
+        m-jzx272h: func(a0: own<res2>) -> own<res0>;
+        m-hecve6p: func(a0: own<res2>, a1: option<tuple<own<res0>, string>>) -> own<res1>;
+        m-xdgdzvg: func(a0: tuple<own<res1>, string>) -> string;
+        s-o9gd8af: static func(a0: tuple<own<res0>, string>) -> own<res1>;
+    }
+
+    f-w95jmsn: func(a0: own<res1>) -> option<own<res0>>;
+    f-feepzhp: func(a0: result<own<res1>, string>) -> own<res1>;
+}
+
+world world0-afno6b9m {
+    export itf-arpoig8f1c;
+    include wasi:cli/imports@0.2.0;
+    export wasi:cli/run@0.2.0;
+}
